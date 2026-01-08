@@ -1,0 +1,104 @@
+@font-face {
+    font-family: 'Figtree';
+    src: url(./assets/fonts/Figtree-VariableFont_wght.ttf);
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height:100vh;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    background-color: hsl(47, 88%, 63%);
+
+    width: 90%;
+    height: 85%;
+
+    box-shadow: 0px 20px 40px 0px hsl(240, 5%, 70%);
+}
+
+.blog-card{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: hsl(0, 0%, 100%);
+    font-family: 'Figtree';
+
+    width: 320px;
+    height: 460px;
+
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 10px 10px 0px 0px hsl(240, 2%, 10%);
+
+}
+
+.blog-card img.blog-image{
+    align-self: center;
+    border-radius: 10px;
+
+    transform: translateY(-10px);
+}
+
+.author-image{
+    align-self: right;
+}
+
+.blog-tag{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: hsl(47, 88%, 63%);
+    width: 90px;
+    height: 35px;
+    
+    border-radius: 5px;
+
+    transform: translateY(10px);
+
+    font-weight: 800;
+
+    margin-bottom: 10px;
+}
+
+#2{
+    font-size: 17px;
+    color: hsl(0, 0%, 4%);
+}
+
+h1{
+    font-size: 26px;
+    font-weight: 800;
+    color: hsl(240, 4%, 5%);
+
+    margin-top: 15px;
+    margin-bottom: 2px;
+}
+
+p{
+    font-size: 16px;
+    color: hsl(0, 0%, 42%);
+
+    margin-bottom: 20px;
+    margin-top: 5px;
+}
+
+.author{
+    display: inline-flex;
+    align-items: center;
+    gap:10px;
+
+    font-weight: 800;
+}
+
+
